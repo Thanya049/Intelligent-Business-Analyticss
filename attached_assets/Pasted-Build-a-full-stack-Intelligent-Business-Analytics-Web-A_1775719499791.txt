@@ -1,0 +1,95 @@
+Build a full-stack Intelligent Business Analytics Web App using Python and Streamlit that works without any external API keys.
+
+The application should simulate an AI-powered business analyst by analyzing uploaded datasets and generating automated insights, trends, anomalies, and actionable recommendations using rule-based logic instead of LLM APIs.
+
+Core Requirements:
+
+1. Frontend (Streamlit UI):
+
+* Clean, modern dashboard interface
+* File uploader (CSV/Excel)
+* Sections:
+
+  * Dataset preview
+  * KPI metrics (total, average, growth)
+  * Trend charts (line graphs)
+  * Category comparison (bar charts)
+  * Correlation heatmap
+  * Anomaly highlights
+  * Insights & Recommendations panel
+
+2. Data Processing (Pandas):
+
+* Automatically detect:
+
+  * Numeric columns
+  * Categorical columns
+  * Date columns (if available)
+* Handle missing values
+* Generate summary statistics
+
+3. Automated Exploratory Data Analysis:
+
+* Show:
+
+  * Mean, median, standard deviation
+  * Missing values report
+  * Correlation matrix
+  * Top categories
+
+4. Trend Detection:
+
+* If date column exists:
+
+  * Perform time-series grouping
+  * Detect increasing or decreasing trends
+* Show growth percentage
+
+5. Anomaly Detection:
+
+* Use statistical methods (Z-score or IQR)
+* Highlight outliers in charts and tables
+
+6. Rule-Based “AI Insights Engine” (IMPORTANT):
+   Generate intelligent insights using conditions such as:
+
+* If revenue drops over time → "Revenue is declining, consider improving marketing strategies"
+* If one category dominates → "High dependency on a single category"
+* If anomalies detected → "Unusual spike/drop detected, investigate further"
+* If high correlation → "Strong relationship between variables"
+
+7. Business Report Generator:
+
+* Automatically generate:
+
+  * Executive Summary
+  * Key Insights
+  * Detected Anomalies
+  * Business Recommendations
+
+8. Visualizations:
+
+* Use Plotly or Streamlit charts:
+
+  * Line charts
+  * Bar charts
+  * Heatmaps
+
+9. User Flow:
+
+* Upload dataset → Click Analyze → View dashboard + insights
+
+10. Project Structure:
+
+* Single Streamlit app (app.py) is fine
+* Keep code clean and well-commented
+
+Goal:
+The app should behave like a smart business analyst that explains insights and gives recommendations, even without using AI APIs.
+
+Focus on making insights meaningful, clear, and actionable rather than just showing charts.
+
+Bonus:
+
+* Add a “Download Report” button
+* Add simple natural language-like explanations
